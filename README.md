@@ -1,1 +1,1 @@
-# laba_inter
+# laba_inter s
