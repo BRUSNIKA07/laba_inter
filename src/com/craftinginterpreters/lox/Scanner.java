@@ -93,7 +93,7 @@ class Scanner {
                 break;
 
             case ';':
-                addToken(SEMICOLOR);
+                addToken(SEMICOLON);
                 break;
 
             case '*':
