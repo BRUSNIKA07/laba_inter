@@ -1,32 +1,37 @@
+print "IF ELSE";
+
 var a = 10;
-var b = 20;
-var c = 30;
 
-print a + b;
-
-{
-    var a = 100;
-    var b = 200;
-
-    {
-        var a = 1000;
-
-        print a;
-        print b;
-        print c;
-    }
-
-    print a;
-    print b;
-    print c;
+if (a > 5) {
+    print "YES";
+} else {
+    print "NO";
 }
 
-print a;
+print "LOGICAL";
+
+print true and false;
+print false or true;
+print nil or 100;
+
+print "SHORT CIRCUIT";
+
+var b = 0;
+false and (b = 10);
+true or (b = 20);
 print b;
-print c;
 
-a = 50;
-print a;
+print "WHILE";
 
-var empty;
-print empty;
+var x = 0;
+
+while (x < 3) {
+    print x;
+    x = x + 1;
+}
+
+print "FOR";
+
+for (var i = 0; i < 5; i = i + 1) {
+    print i;
+}
